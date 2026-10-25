@@ -1,0 +1,113 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Tamara Gedankien": {
+      "orcid": "0000-0002-6007-3928",
+      "affiliations": [
+        {
+          "name": "Columbia University",
+          "identifier": "edmo:3533",
+          "scheme": "OTHER"
+        }
+      ]
+    },
+    "Jennifer Kriegel": {},
+    "Erfan Zabeh": {
+      "orcid": "0000-0002-9312-9617",
+      "affiliations": [
+        {
+          "name": "Columbia University",
+          "identifier": "https://ror.org/00hj8s172",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Columbia University Mortimer B Zuckerman Mind Brain Behaviour Institute"
+        }
+      ]
+    },
+    "David McDonagh": {},
+    "Bradley Lega": {
+      "orcid": "0000-0003-3634-406X",
+      "affiliations": [
+        {
+          "name": "The University of Texas Southwestern Medical Center",
+          "identifier": "https://ror.org/05byvp690",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Joshua Jacobs": {
+      "orcid": "0000-0003-1807-6882",
+      "affiliations": [
+        {
+          "name": "Columbia University",
+          "identifier": "https://ror.org/00hj8s172",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23327706",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000616",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000616",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Cholinergic blockade and human hippocampal theta: scopolamine/placebo bipolar hippocampal LFP epochs (Gedankien et al., zenodo:23327706)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "689 MB (45 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Bipolar-referenced hippocampal local field potential (LFP) recordings from 11 epilepsy patients with depth electrodes, collected under placebo and scopolamine (cholinergic blockade) conditions during an associative recognition memory task. The data are author-preprocessed, discontinuous 4.5-s epochs sampled at 1000 Hz (5,143 epochs across 22 runs). The dataset supports investigation of the role of hippocampal theta oscillations in memory encoding versus retrieval.",
+  "methods_description": "Hippocampal depth-electrode LFP was recorded at 1000 Hz and bipolar referenced. Authors pre-segmented the signals into 4.5-s epochs per drug condition (placebo, scopolamine) across four recording blocks. Epochs were concatenated per subject and session in BIDS with epoch_start boundary events. Identical duplicate block files in the source were collapsed into one run per subject and session.",
+  "keywords": [
+    {
+      "term": "SEEG"
+    },
+    {
+      "term": "hippocampus"
+    },
+    {
+      "term": "scopolamine"
+    },
+    {
+      "term": "theta rhythm"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "associative recognition memory"
+    },
+    {
+      "term": "cholinergic blockade"
+    }
+  ],
+  "source_hash": "962cc7e70a773706ef3cc5e4fb64c88ea5cd5a98804a6dda79fa782b779bee89"
+}
