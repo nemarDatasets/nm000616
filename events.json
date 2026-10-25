@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "start of the epoch in the concatenated run file",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "epoch length (4500 samples at 1000 Hz = 4.5 s)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "epoch_start = start of a discontinuous 4.5-s epoch (no further trial labelling is in the public release files used)"
+  },
+  "sample": {
+    "Description": "0-based sample index of onset in the concatenated file"
+  },
+  "epoch_index": {
+    "Description": "1-based position of the epoch in this run, in source array order"
+  }
+}

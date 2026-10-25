@@ -1,0 +1,11 @@
+{
+  "participant_id": {
+    "Description": "de-identified patient study code used by the authors (UT### Zenodo file naming)"
+  },
+  "species": {
+    "Description": "species"
+  },
+  "sex": {
+    "Description": "not released in these files"
+  }
+}

@@ -1,0 +1,1170 @@
+{
+  "n_subjects": 11,
+  "n_runs": 22,
+  "n_epochs_total": 5143,
+  "hours_total": 6.42875,
+  "duplicate_block_groups": {
+    "UT316/placebo": {
+      "be7a3c6191e7747172951cc2b8a4a6a5": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT316/scopolamine": {
+      "3a495c094950af5bf94f6d6d00dd706a": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT325/placebo": {
+      "78a348ca4f046c3783b048dc9e2f8997": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT325/scopolamine": {
+      "8ca6ea314f3bd52c9a185f42bd85a8aa": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT350/placebo": {
+      "b19f89030cb38dc84885b79853a47b23": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT350/scopolamine": {
+      "e335ef032ec6100d97fa6c4ebc799f3e": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT357/placebo": {
+      "7c4098990c70d4125081625a4b1cd732": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT357/scopolamine": {
+      "d4b51bef454e869fb207d90f36928821": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT360/placebo": {
+      "1d8f82361fe9dcaeaf4d905340840334": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT360/scopolamine": {
+      "4934261d8184ca1359fc213e4990c773": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT367/placebo": {
+      "7567aea3a8b0fcb385034f269559a1c4": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT367/scopolamine": {
+      "fc5df6671adcd3fe3e4f79ce6071dac2": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT372/placebo": {
+      "70954fe69f0a83fd607dc94cffefccf7": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT372/scopolamine": {
+      "48555349d11127a80126ea6a9c06a679": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT377/placebo": {
+      "c4474b085d9ceff10e24b5f6fc552189": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT377/scopolamine": {
+      "b288cfc5e89d117a38f48240ae62ab04": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT381/placebo": {
+      "e39042ed93f7efbb81a4dd09af54b6f3": [
+        1,
+        3,
+        4
+      ]
+    },
+    "UT381/scopolamine": {
+      "ee8191212d2455dc371ac7d8b40d5153": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT385/placebo": {
+      "2c047c4337a355bfe1c60db08b366fa2": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT385/scopolamine": {
+      "8b3c4ed2967e825c118267193d5b9f98": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT389/placebo": {
+      "4d9656e0931f59a74270524e4c4ffe8e": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "UT389/scopolamine": {
+      "550ca7ed6794e8707d19d36a7fec17ad": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "n_duplicate_files_skipped": 65,
+  "chan_count_by_sub": {
+    "316": 5,
+    "325": 8,
+    "350": 10,
+    "357": 9,
+    "360": 10,
+    "367": 10,
+    "372": 4,
+    "377": 6,
+    "381": 6,
+    "385": 11,
+    "389": 7
+  },
+  "missing_expected": [
+    "placebo_block_2_UT381.pkl"
+  ],
+  "roundtrip_all_ok": true,
+  "runs": [
+    {
+      "sub": "UT316",
+      "cond": "placebo",
+      "block": 1,
+      "source_md5": "be7a3c6191e7747172951cc2b8a4a6a5",
+      "source_files": [
+        "placebo_block_1_UT316.pkl",
+        "placebo_block_2_UT316.pkl",
+        "placebo_block_3_UT316.pkl",
+        "placebo_block_4_UT316.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 5,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 3.3833489716579646e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            97.92104211426101,
+            99.72106634290998,
+            100.4476327441128
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            106.47071609837978,
+            118.80490952970997,
+            127.0631259393074
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            62.80714209082769,
+            76.08955075208483,
+            84.19969814864416
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT316",
+      "cond": "scopolamine",
+      "block": 1,
+      "source_md5": "3a495c094950af5bf94f6d6d00dd706a",
+      "source_files": [
+        "scopolamine_block_1_UT316.pkl",
+        "scopolamine_block_2_UT316.pkl",
+        "scopolamine_block_3_UT316.pkl",
+        "scopolamine_block_4_UT316.pkl"
+      ],
+      "n_epochs": 239,
+      "n_channels": 5,
+      "n_samples": 1075500,
+      "duration_s": 1075.5,
+      "roundtrip_max_rel_err": 3.323334873494833e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            -33.10974616369564,
+            -40.85212620107512,
+            -44.82334846447456
+          ]
+        },
+        {
+          "epoch_index": 120,
+          "first3_source": [
+            -121.56631218975473,
+            -136.2277057810209,
+            -145.75499835802373
+          ]
+        },
+        {
+          "epoch_index": 239,
+          "first3_source": [
+            15.711765086135562,
+            11.582334633828909,
+            2.418805035338095
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT325",
+      "cond": "placebo",
+      "block": 1,
+      "source_md5": "78a348ca4f046c3783b048dc9e2f8997",
+      "source_files": [
+        "placebo_block_1_UT325.pkl",
+        "placebo_block_2_UT325.pkl",
+        "placebo_block_3_UT325.pkl",
+        "placebo_block_4_UT325.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 8,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 3.281003784390229e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            8.838701201099877,
+            12.171647331883598,
+            14.47333108374104
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            17.758798526183384,
+            23.085215363372694,
+            28.976339179505217
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            43.480102167651395,
+            49.688130843287084,
+            55.92388011237899
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT325",
+      "cond": "scopolamine",
+      "block": 1,
+      "source_md5": "8ca6ea314f3bd52c9a185f42bd85a8aa",
+      "source_files": [
+        "scopolamine_block_1_UT325.pkl",
+        "scopolamine_block_2_UT325.pkl",
+        "scopolamine_block_3_UT325.pkl",
+        "scopolamine_block_4_UT325.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 8,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 3.302874930774478e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            12.95548784742158,
+            13.437724150443547,
+            14.821917743691609
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            -4.551362829550148,
+            -8.656020466828545,
+            -17.424707649481558
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            -46.93075012970608,
+            -48.159138000444806,
+            -48.16384215142392
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT350",
+      "cond": "placebo",
+      "block": 1,
+      "source_md5": "b19f89030cb38dc84885b79853a47b23",
+      "source_files": [
+        "placebo_block_1_UT350.pkl",
+        "placebo_block_2_UT350.pkl",
+        "placebo_block_3_UT350.pkl",
+        "placebo_block_4_UT350.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 10,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 5.1530082683848965e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            11.01202496590398,
+            13.173375557542263,
+            13.9994113016025
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            -32.58026669783718,
+            -31.135841082588517,
+            -29.690520055510873
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            -46.6503787374013,
+            -42.03386502067628,
+            -37.18896429770636
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT350",
+      "cond": "scopolamine",
+      "block": 1,
+      "source_md5": "e335ef032ec6100d97fa6c4ebc799f3e",
+      "source_files": [
+        "scopolamine_block_1_UT350.pkl",
+        "scopolamine_block_2_UT350.pkl",
+        "scopolamine_block_3_UT350.pkl",
+        "scopolamine_block_4_UT350.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 10,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 5.132490308076483e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            62.58421531693504,
+            57.88858252251058,
+            55.5936840156942
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            -145.99972896775958,
+            -152.2094092133247,
+            -158.33491823100823
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            93.03322761060306,
+            93.83421236111901,
+            94.60314867097969
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT357",
+      "cond": "placebo",
+      "block": 1,
+      "source_md5": "7c4098990c70d4125081625a4b1cd732",
+      "source_files": [
+        "placebo_block_1_UT357.pkl",
+        "placebo_block_2_UT357.pkl",
+        "placebo_block_3_UT357.pkl",
+        "placebo_block_4_UT357.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 9,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 4.2339566875428365e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            -57.755537450218334,
+            -61.397998481281796,
+            -66.73177336990508
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            5.021302182228517,
+            1.7923700348548282,
+            0.5684038853893034
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            20.626202509434542,
+            28.03981317977154,
+            35.49121243900216
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT357",
+      "cond": "scopolamine",
+      "block": 1,
+      "source_md5": "d4b51bef454e869fb207d90f36928821",
+      "source_files": [
+        "scopolamine_block_1_UT357.pkl",
+        "scopolamine_block_2_UT357.pkl",
+        "scopolamine_block_3_UT357.pkl",
+        "scopolamine_block_4_UT357.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 9,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 3.734884384847136e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            24.13779820803368,
+            17.033958760882125,
+            6.733168008804528
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            -88.20755003365946,
+            -83.97766304131127,
+            -77.47059233964598
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            -63.51064072857537,
+            -64.8695232918036,
+            -66.55433001193413
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT360",
+      "cond": "placebo",
+      "block": 1,
+      "source_md5": "1d8f82361fe9dcaeaf4d905340840334",
+      "source_files": [
+        "placebo_block_1_UT360.pkl",
+        "placebo_block_2_UT360.pkl",
+        "placebo_block_3_UT360.pkl",
+        "placebo_block_4_UT360.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 10,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 5.7221048995907976e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            -27.74814850372348,
+            -29.918973532132743,
+            -33.168581883785976
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            -43.56460907457378,
+            -47.432344447619265,
+            -51.617369880753685
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            -11.885764840457492,
+            -10.246168611988228,
+            -6.468130458987158
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT360",
+      "cond": "scopolamine",
+      "block": 1,
+      "source_md5": "4934261d8184ca1359fc213e4990c773",
+      "source_files": [
+        "scopolamine_block_1_UT360.pkl",
+        "scopolamine_block_2_UT360.pkl",
+        "scopolamine_block_3_UT360.pkl",
+        "scopolamine_block_4_UT360.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 10,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 5.3034662259630014e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            -57.35507159187845,
+            -44.85049102352492,
+            -34.75267539903546
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            2.080552639383129,
+            3.646581313238877,
+            7.756617933480995
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            -47.220601652615144,
+            -28.38204236448066,
+            -12.236087021807379
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT367",
+      "cond": "placebo",
+      "block": 1,
+      "source_md5": "7567aea3a8b0fcb385034f269559a1c4",
+      "source_files": [
+        "placebo_block_1_UT367.pkl",
+        "placebo_block_2_UT367.pkl",
+        "placebo_block_3_UT367.pkl",
+        "placebo_block_4_UT367.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 10,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 3.1168795679102435e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            -48.512601823004495,
+            -47.416979605745624,
+            -41.02960428293619
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            -19.01077499917453,
+            -14.723769274491532,
+            -9.608464459910433
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            86.97098319357674,
+            81.37796073000693,
+            77.85542753847453
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT367",
+      "cond": "scopolamine",
+      "block": 1,
+      "source_md5": "fc5df6671adcd3fe3e4f79ce6071dac2",
+      "source_files": [
+        "scopolamine_block_1_UT367.pkl",
+        "scopolamine_block_2_UT367.pkl",
+        "scopolamine_block_3_UT367.pkl",
+        "scopolamine_block_4_UT367.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 10,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 5.064003027162026e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            -47.86408008872641,
+            -36.42189306408272,
+            -25.649106233374024
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            99.187450520845,
+            108.81760678189237,
+            119.09994250457615
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            47.46736641706859,
+            58.23337754657134,
+            72.39947320832286
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT372",
+      "cond": "placebo",
+      "block": 1,
+      "source_md5": "70954fe69f0a83fd607dc94cffefccf7",
+      "source_files": [
+        "placebo_block_1_UT372.pkl",
+        "placebo_block_2_UT372.pkl",
+        "placebo_block_3_UT372.pkl",
+        "placebo_block_4_UT372.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 4,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 5.2497370243438793e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            -9.485563919272892,
+            -13.572322512794019,
+            -20.615812373901807
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            -6.662043776164452,
+            -2.8885413119225447,
+            -3.8209705123682287
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            45.40944884965369,
+            48.28687059953797,
+            52.807887436732415
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT372",
+      "cond": "scopolamine",
+      "block": 1,
+      "source_md5": "48555349d11127a80126ea6a9c06a679",
+      "source_files": [
+        "scopolamine_block_1_UT372.pkl",
+        "scopolamine_block_2_UT372.pkl",
+        "scopolamine_block_3_UT372.pkl",
+        "scopolamine_block_4_UT372.pkl"
+      ],
+      "n_epochs": 209,
+      "n_channels": 4,
+      "n_samples": 940500,
+      "duration_s": 940.5,
+      "roundtrip_max_rel_err": 4.734828313908608e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            -35.377393181310495,
+            -37.5650352015844,
+            -40.49647045178869
+          ]
+        },
+        {
+          "epoch_index": 105,
+          "first3_source": [
+            -15.753918785357582,
+            -16.588494318772742,
+            -15.549654976824675
+          ]
+        },
+        {
+          "epoch_index": 209,
+          "first3_source": [
+            19.086772256587572,
+            24.581242052701892,
+            31.81734423060638
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT377",
+      "cond": "placebo",
+      "block": 1,
+      "source_md5": "c4474b085d9ceff10e24b5f6fc552189",
+      "source_files": [
+        "placebo_block_1_UT377.pkl",
+        "placebo_block_2_UT377.pkl",
+        "placebo_block_3_UT377.pkl",
+        "placebo_block_4_UT377.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 6,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 5.1070601194550766e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            9.024016663395019,
+            6.321602987614694,
+            4.55262798799951
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            -9.321493083176826,
+            -11.016554422737395,
+            -11.892542971594809
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            -24.253288268993682,
+            -25.350523413107943,
+            -25.629704042669434
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT377",
+      "cond": "scopolamine",
+      "block": 1,
+      "source_md5": "b288cfc5e89d117a38f48240ae62ab04",
+      "source_files": [
+        "scopolamine_block_1_UT377.pkl",
+        "scopolamine_block_2_UT377.pkl",
+        "scopolamine_block_3_UT377.pkl",
+        "scopolamine_block_4_UT377.pkl"
+      ],
+      "n_epochs": 239,
+      "n_channels": 6,
+      "n_samples": 1075500,
+      "duration_s": 1075.5,
+      "roundtrip_max_rel_err": 4.718970029215417e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            66.60334258372121,
+            63.606490133198115,
+            59.89585493051022
+          ]
+        },
+        {
+          "epoch_index": 120,
+          "first3_source": [
+            11.581808669790794,
+            15.885549364490368,
+            21.191738424961652
+          ]
+        },
+        {
+          "epoch_index": 239,
+          "first3_source": [
+            -46.96432998206323,
+            -46.738079104893394,
+            -47.22741714820166
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT381",
+      "cond": "placebo",
+      "block": 1,
+      "source_md5": "e39042ed93f7efbb81a4dd09af54b6f3",
+      "source_files": [
+        "placebo_block_1_UT381.pkl",
+        "placebo_block_3_UT381.pkl",
+        "placebo_block_4_UT381.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 6,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 5.3002955991971095e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            29.385519486646118,
+            28.619268624280018,
+            26.77612822661374
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            -52.9850357386614,
+            -56.52317715310012,
+            -59.587590857297634
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            4.635147332547573,
+            8.941076830730031,
+            12.784496863859655
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT381",
+      "cond": "scopolamine",
+      "block": 1,
+      "source_md5": "ee8191212d2455dc371ac7d8b40d5153",
+      "source_files": [
+        "scopolamine_block_1_UT381.pkl",
+        "scopolamine_block_2_UT381.pkl",
+        "scopolamine_block_3_UT381.pkl",
+        "scopolamine_block_4_UT381.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 6,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 3.433204572288427e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            -62.194449636824636,
+            -57.54682982661548,
+            -53.083359380108995
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            -9.035413430224674,
+            -10.815524019443592,
+            -12.003103897125671
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            -155.71030376573515,
+            -149.02304693924646,
+            -142.5027652657936
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT385",
+      "cond": "placebo",
+      "block": 1,
+      "source_md5": "2c047c4337a355bfe1c60db08b366fa2",
+      "source_files": [
+        "placebo_block_1_UT385.pkl",
+        "placebo_block_2_UT385.pkl",
+        "placebo_block_3_UT385.pkl",
+        "placebo_block_4_UT385.pkl"
+      ],
+      "n_epochs": 176,
+      "n_channels": 11,
+      "n_samples": 792000,
+      "duration_s": 792.0,
+      "roundtrip_max_rel_err": 5.627086101910354e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            89.64536716700812,
+            92.07795310323692,
+            94.28044094427491
+          ]
+        },
+        {
+          "epoch_index": 89,
+          "first3_source": [
+            -119.39792578123911,
+            -116.31710893561993,
+            -115.99774317818377
+          ]
+        },
+        {
+          "epoch_index": 176,
+          "first3_source": [
+            71.51191588440683,
+            76.31756616965356,
+            78.6068672596581
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT385",
+      "cond": "scopolamine",
+      "block": 1,
+      "source_md5": "8b3c4ed2967e825c118267193d5b9f98",
+      "source_files": [
+        "scopolamine_block_1_UT385.pkl",
+        "scopolamine_block_2_UT385.pkl",
+        "scopolamine_block_3_UT385.pkl",
+        "scopolamine_block_4_UT385.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 11,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 5.4129239012670086e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            3.511070422034912,
+            0.6644164692747341,
+            -1.5525186988511976
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            50.81659081453855,
+            52.426321145019436,
+            52.36075518632295
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            197.5454560337825,
+            206.49898554019887,
+            213.74797212621368
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT389",
+      "cond": "placebo",
+      "block": 1,
+      "source_md5": "4d9656e0931f59a74270524e4c4ffe8e",
+      "source_files": [
+        "placebo_block_1_UT389.pkl",
+        "placebo_block_2_UT389.pkl",
+        "placebo_block_3_UT389.pkl",
+        "placebo_block_4_UT389.pkl"
+      ],
+      "n_epochs": 200,
+      "n_channels": 7,
+      "n_samples": 900000,
+      "duration_s": 900.0,
+      "roundtrip_max_rel_err": 5.1991524081850574e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            37.566469276898424,
+            35.95118155185088,
+            34.44097134999895
+          ]
+        },
+        {
+          "epoch_index": 101,
+          "first3_source": [
+            91.81156587701692,
+            90.84026723714364,
+            90.08832157516945
+          ]
+        },
+        {
+          "epoch_index": 200,
+          "first3_source": [
+            1.204972699072251,
+            5.063135264924936,
+            8.782668894046976
+          ]
+        }
+      ]
+    },
+    {
+      "sub": "UT389",
+      "cond": "scopolamine",
+      "block": 1,
+      "source_md5": "550ca7ed6794e8707d19d36a7fec17ad",
+      "source_files": [
+        "scopolamine_block_1_UT389.pkl",
+        "scopolamine_block_2_UT389.pkl",
+        "scopolamine_block_3_UT389.pkl",
+        "scopolamine_block_4_UT389.pkl"
+      ],
+      "n_epochs": 240,
+      "n_channels": 7,
+      "n_samples": 1080000,
+      "duration_s": 1080.0,
+      "roundtrip_max_rel_err": 4.269099650285871e-08,
+      "roundtrip_ok": true,
+      "spot_check": [
+        {
+          "epoch_index": 1,
+          "first3_source": [
+            -25.299148023207945,
+            -25.072573994252114,
+            -24.405241215085933
+          ]
+        },
+        {
+          "epoch_index": 121,
+          "first3_source": [
+            21.346827402026676,
+            18.38199397842962,
+            15.677512327562024
+          ]
+        },
+        {
+          "epoch_index": 240,
+          "first3_source": [
+            -25.203078917327165,
+            -25.299045148566368,
+            -24.708625970479414
+          ]
+        }
+      ]
+    }
+  ]
+}

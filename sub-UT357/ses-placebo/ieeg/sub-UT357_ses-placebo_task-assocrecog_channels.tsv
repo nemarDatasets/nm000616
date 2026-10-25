@@ -1,0 +1,10 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+hip01	SEEG	µV	n/a	n/a	1000.0	bipolar (adjacent hippocampal contact pair)	hippocampus	good	n/a	bipolar-referenced hippocampal contact pair, channel index assigned by this conversion (source releases no contact labels)
+hip02	SEEG	µV	n/a	n/a	1000.0	bipolar (adjacent hippocampal contact pair)	hippocampus	good	n/a	bipolar-referenced hippocampal contact pair, channel index assigned by this conversion (source releases no contact labels)
+hip03	SEEG	µV	n/a	n/a	1000.0	bipolar (adjacent hippocampal contact pair)	hippocampus	good	n/a	bipolar-referenced hippocampal contact pair, channel index assigned by this conversion (source releases no contact labels)
+hip04	SEEG	µV	n/a	n/a	1000.0	bipolar (adjacent hippocampal contact pair)	hippocampus	good	n/a	bipolar-referenced hippocampal contact pair, channel index assigned by this conversion (source releases no contact labels)
+hip05	SEEG	µV	n/a	n/a	1000.0	bipolar (adjacent hippocampal contact pair)	hippocampus	good	n/a	bipolar-referenced hippocampal contact pair, channel index assigned by this conversion (source releases no contact labels)
+hip06	SEEG	µV	n/a	n/a	1000.0	bipolar (adjacent hippocampal contact pair)	hippocampus	good	n/a	bipolar-referenced hippocampal contact pair, channel index assigned by this conversion (source releases no contact labels)
+hip07	SEEG	µV	n/a	n/a	1000.0	bipolar (adjacent hippocampal contact pair)	hippocampus	good	n/a	bipolar-referenced hippocampal contact pair, channel index assigned by this conversion (source releases no contact labels)
+hip08	SEEG	µV	n/a	n/a	1000.0	bipolar (adjacent hippocampal contact pair)	hippocampus	good	n/a	bipolar-referenced hippocampal contact pair, channel index assigned by this conversion (source releases no contact labels)
+hip09	SEEG	µV	n/a	n/a	1000.0	bipolar (adjacent hippocampal contact pair)	hippocampus	good	n/a	bipolar-referenced hippocampal contact pair, channel index assigned by this conversion (source releases no contact labels)

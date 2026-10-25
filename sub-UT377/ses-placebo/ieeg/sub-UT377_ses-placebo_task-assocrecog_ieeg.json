@@ -1,0 +1,23 @@
+{
+  "TaskName": "assocrecog",
+  "TaskDescription": "Associative recognition memory task, placebo session: bipolar hippocampal LFP, 240 discontinuous 4.5-s epochs concatenated in source order (each epoch_start event marks a boundary).",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": "n/a",
+  "RecordingType": "epoched",
+  "EpochLength": 4.5,
+  "RecordingDuration": 1080.0,
+  "SEEGChannelCount": 6,
+  "ECOGChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "iEEGReference": "bipolar (adjacent hippocampal contact pairs)",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "stereo-EEG hippocampal depth electrodes, bipolar-referenced contact pairs",
+  "ElectricalStimulation": false,
+  "SoftwareFilters": "n/a",
+  "SubjectArtefactDescription": "240 discontinuous preprocessed epochs of 4500 samples concatenated in source order; NOT a continuous recording. Units are µV (as provided by the authors' release)."
+}

@@ -1,0 +1,12 @@
+{
+  "rt_all": true,
+  "hours_report": 6.42875,
+  "n_subjects": 11,
+  "n_runs": 22,
+  "recording_types": [
+    "epoched"
+  ],
+  "dropped_work_files": [],
+  "source_draft": "work/unlock400/lega_23327706/bids_draft",
+  "staged_by": "harness/dep1025a_stage.py"
+}

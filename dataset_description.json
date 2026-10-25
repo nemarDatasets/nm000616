@@ -1,0 +1,54 @@
+{
+  "Name": "Cholinergic blockade and human hippocampal theta: scopolamine/placebo bipolar hippocampal LFP epochs (Gedankien et al., zenodo:23327706)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Tamara Gedankien",
+    "Jennifer Kriegel",
+    "Erfan Zabeh",
+    "David McDonagh",
+    "Bradley Lega",
+    "Joshua Jacobs"
+  ],
+  "Acknowledgements": "Private NEMAR copy of Zenodo record 23327706 (Gedankien, Kriegel, Zabeh, McDonagh, Lega, Jacobs; 'Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval'; doi:10.5281/zenodo.23327706). Not to be published. Licence: CC BY 4.0 (Zenodo record 23327706 licence field: 'cc-by-4.0', Creative Commons Attribution 4.0 International).",
+  "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.23327706.",
+  "EthicsApprovals": [
+    "Human intracranial recordings; IRB approval per the source study (not detailed in the Zenodo record metadata)."
+  ],
+  "ReferencesAndLinks": [
+    "Gedankien T, Kriegel J, Zabeh E, McDonagh D, Lega B, Jacobs J. Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval. eLife 14 (2026). Data: https://doi.org/10.5281/zenodo.23327706",
+    "Data licence: CC BY 4.0."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Gedankien/Lega preprocessing",
+      "Description": "Bipolar-referenced hippocampal LFP, pre-segmented by the authors into 4.5-s epochs per condition, stored as numpy pickles.",
+      "CodeURL": "n/a"
+    },
+    {
+      "Name": "convert_lega.py",
+      "Description": "BIDS conversion: epochs concatenated per run with boundary events; restricted numpy-only unpickler used to load source pickles.",
+      "CodeURL": "n/a"
+    },
+    {
+      "Name": "dep1025a_stage.py",
+      "Description": "Packaging of the unlock400 BIDS draft as a private NEMAR copy (README/licence text only; data files unchanged)."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.23327706",
+      "URL": "https://doi.org/10.5281/zenodo.23327706"
+    }
+  ],
+  "Keywords": [
+    "SEEG",
+    "hippocampus",
+    "scopolamine",
+    "placebo",
+    "bipolar",
+    "epoched",
+    "associative recognition memory"
+  ]
+}
