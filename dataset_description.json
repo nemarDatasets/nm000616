@@ -1,5 +1,5 @@
 {
-  "Name": "Cholinergic blockade and human hippocampal theta: scopolamine/placebo bipolar hippocampal LFP epochs (Gedankien et al., zenodo:23327706)",
+  "Name": "Cholinergic blockade and human hippocampal theta bipolar LFP epochs",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -14,11 +14,12 @@
   "Acknowledgements": "Private NEMAR copy of Zenodo record 23327706 (Gedankien, Kriegel, Zabeh, McDonagh, Lega, Jacobs; 'Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval'; doi:10.5281/zenodo.23327706). Not to be published. Licence: CC BY 4.0 (Zenodo record 23327706 licence field: 'cc-by-4.0', Creative Commons Attribution 4.0 International).",
   "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.23327706.",
   "EthicsApprovals": [
-    "Human intracranial recordings; IRB approval per the source study (not detailed in the Zenodo record metadata)."
+    "Institutional Review Board of Human Subjects Research, University of Texas Southwestern Medical Center; written informed consent (Gedankien et al. 2026, eLife, PMC13754277)."
   ],
   "ReferencesAndLinks": [
     "Gedankien T, Kriegel J, Zabeh E, McDonagh D, Lega B, Jacobs J. Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval. eLife 14 (2026). Data: https://doi.org/10.5281/zenodo.23327706",
-    "Data licence: CC BY 4.0."
+    "Data licence: CC BY 4.0.",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754277/"
   ],
   "GeneratedBy": [
     {
@@ -50,5 +51,6 @@
     "bipolar",
     "epoched",
     "associative recognition memory"
-  ]
+  ],
+  "Version": "1.0.1"
 }
