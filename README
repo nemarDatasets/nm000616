@@ -66,13 +66,12 @@ Content: 5,143 epochs of 4.5 s (22 runs, 11 subjects); 6.43 h of epoched signal.
 
 Person-overlap flag: the 11 patients here (UT316-UT389, Lega lab, UT Southwestern) may include people who are also in nm000598 (Seger/Lega/Ekstrom 2023, Zenodo 8058006, same lab and site, 11 patients). No shared identifier, age, sex or date exists in either release, so the overlap cannot be decided from the files. Do not pool subject counts of the two datasets as distinct people until the authors confirm.
 
-## Private NEMAR copy
-Private NEMAR copy of Zenodo record 23327706 (Gedankien, Kriegel, Zabeh, McDonagh, Lega, Jacobs; 'Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval'; doi:10.5281/zenodo.23327706): https://doi.org/10.5281/zenodo.23327706. Do not publish.
+## Source and provenance
+NEMAR BIDS release of Zenodo record 23327706 (Gedankien, Kriegel, Zabeh, McDonagh, Lega, Jacobs; 'Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval'; doi:10.5281/zenodo.23327706): https://doi.org/10.5281/zenodo.23327706.
 Licence: CC BY 4.0 (Zenodo record 23327706 licence field: 'cc-by-4.0', Creative Commons Attribution 4.0 International).
 Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording dates) have the day set to 01.
 
 ## Who may use the data
-Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
 (https://doi.org/10.5281/zenodo.23327706).
 
 ## Ethics
