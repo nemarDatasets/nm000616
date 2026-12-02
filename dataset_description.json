@@ -1,5 +1,5 @@
 {
-  "Name": "Cholinergic blockade and human hippocampal theta bipolar LFP epochs",
+  "Name": "Gedankien/Lega scopolamine bipolar hippocampal LFP epochs (zenodo:23327706)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -34,7 +34,7 @@
     },
     {
       "Name": "dep1025a_stage.py",
-      "Description": "Packaging of the unlock400 BIDS draft as a private NEMAR copy (README/licence text only; data files unchanged)."
+      "Description": "Packaging of the unlock400 BIDS draft as a NEMAR deposit (README/licence text only; data files unchanged)."
     }
   ],
   "SourceDatasets": [
@@ -52,5 +52,5 @@
     "epoched",
     "associative recognition memory"
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }

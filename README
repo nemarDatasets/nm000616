@@ -4,6 +4,11 @@ IMPORTANT: PREPROCESSED, DISCONTINUOUS 4.5-s EPOCHS, not continuous recordings. 
 one subject/session in source array order; `epoch_start` events in `*_events.tsv` and BrainVision `New Segment`
 markers mark every epoch boundary. Do not filter or analyse across epoch boundaries.
 
+
+## Citation and contact
+
+Tamara Gedankien, Jennifer Kriegel, Erfan Zabeh, David McDonagh, Bradley Lega, Joshua Jacobs. "Gedankien/Lega scopolamine bipolar hippocampal LFP epochs (zenodo:23327706)". https://doi.org/10.5281/zenodo.23327706. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 Zenodo record 23327706 (Gedankien, Lega et al.), CC BY 4.0: 11 subjects (UT### study codes), two drug
 conditions (placebo, scopolamine), 4 recording blocks each, bipolar-referenced hippocampal depth-electrode LFP at
@@ -77,3 +82,12 @@ Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording
 ## Ethics
 
 Institutional Review Board of Human Subjects Research, University of Texas Southwestern Medical Center; written informed consent (Gedankien et al. 2026, eLife, PMC13754277).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Institutional Review Board of Human Subjects Research, University of Texas Southwestern Medical Center; written informed consent (Gedankien et al. 2026, eLife, PMC13754277)..
+
+## At a glance
+
+- 11 participant(s); task(s): assocrecog (conversion is signal-identical; details in Conversion below).
