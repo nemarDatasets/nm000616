@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Cholinergic blockade and human hippocampal theta bipolar LFP epochs",
-  "description": "Bipolar-referenced hippocampal local field potentials from depth electrodes in 11 epilepsy patients performing an associative recognition memory task under placebo and scopolamine (cholinergic blockade) conditions. The data are author-preprocessed, discontinuous 4.5-s epochs sampled at 1000 Hz, totaling 5,143 epochs across 22 runs. The dataset supports investigation of the role of hippocampal theta oscillations in memory encoding versus retrieval.",
-  "methods_description": "Hippocampal depth-electrode LFP was recorded at 1000 Hz, bipolar referenced, and pre-segmented by the authors into 4.5-s epochs for each drug condition (placebo, scopolamine) across recording blocks. Epochs were concatenated per subject and session with epoch_start boundary events. Source files were loaded with a restricted numpy-only unpickler, and byte-identical duplicate block files were converted once.",
+  "title": "Gedankien/Lega scopolamine bipolar hippocampal LFP epochs (zenodo:23327706)",
+  "description": "Bipolar-referenced hippocampal local field potentials recorded with depth electrodes in 11 epilepsy patients under placebo and scopolamine (cholinergic blockade) conditions during an associative recognition memory task. The data are author-preprocessed, discontinuous 4.5-s epochs sampled at 1000 Hz, comprising 22 runs and 5,143 epochs in total. The dataset supports investigation of the role of hippocampal theta oscillations in memory encoding versus retrieval.",
+  "methods_description": "Hippocampal depth-electrode LFP was recorded at 1000 Hz and bipolar-referenced. The authors pre-segmented the signals into 4.5-s epochs per condition (placebo or scopolamine, 4 blocks each). Epochs were concatenated per subject and session, with boundary markers, into BrainVision files for the BIDS conversion. Identical duplicate block files in the source were collapsed into one run per session.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -119,5 +119,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "defeb48c160ec493f6662678ab3e3414717283216209f263053c50da3f95a2b8"
+  "source_hash": "13d9abdaa32d0ac1dfc653b85507c35ffd73b5b5388ec953adc7690ca84c9b36"
 }
