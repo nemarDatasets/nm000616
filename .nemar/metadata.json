@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Scopolamine and human hippocampal LFP during memory encoding and retrieval (preprocessed epochs)",
-  "description": "Bipolar-referenced hippocampal local field potentials from depth electrodes in 11 epilepsy patients performing an associative recognition memory task under placebo and scopolamine (cholinergic blockade) conditions. The data are author-preprocessed, discontinuous 4.5-s epochs sampled at 1000 Hz, totaling 5,143 epochs across 22 runs. The dataset supports investigation of the role of hippocampal theta oscillations in memory encoding versus retrieval.",
-  "methods_description": "Hippocampal depth-electrode LFP was recorded at 1000 Hz and bipolar-referenced. The authors pre-segmented the signals into 4.5-s epochs per condition (placebo or scopolamine, 4 blocks each). Epochs were concatenated per subject and session, with boundary markers, into BrainVision files for the BIDS conversion. Identical duplicate block files in the source were collapsed into one run per session.",
+  "description": "Bipolar-referenced hippocampal local field potentials recorded with intracranial depth electrodes in 11 epilepsy patients performing an associative recognition memory task under placebo and scopolamine (cholinergic blockade) conditions. The data are author-preprocessed, discontinuous 4.5-s epochs sampled at 1000 Hz, concatenated per subject and session, comprising 22 runs and 5143 epochs. The dataset supports investigation of the role of hippocampal theta in memory encoding versus retrieval.",
+  "methods_description": "Hippocampal depth-electrode LFP was bipolar-referenced and pre-segmented by the original authors into 4.5-s epochs (4500 samples at 1000 Hz, microvolts) for placebo and scopolamine sessions. Epochs were concatenated per run with epoch_start events and BrainVision segment markers marking boundaries. Identical duplicate block files in the source were collapsed to one run per subject and session.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -55,7 +55,7 @@
   },
   "keywords": [
     {
-      "term": "SEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "Hippocampus",
@@ -73,13 +73,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
     },
     {
-      "term": "local field potentials"
-    },
-    {
       "term": "associative recognition memory"
     },
     {
-      "term": "cholinergic blockade"
+      "term": "local field potential"
     }
   ],
   "related_identifiers": [
@@ -116,8 +113,7 @@
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".xlsx",
     ".yml"
   ],
-  "source_hash": "13d9abdaa32d0ac1dfc653b85507c35ffd73b5b5388ec953adc7690ca84c9b36"
+  "source_hash": "cb7b5c247a8155b36b76620e4ecc352cfbadd20008680cf8851dfbab09df63ad"
 }
