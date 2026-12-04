@@ -1,5 +1,5 @@
 {
-  "Name": "Gedankien/Lega scopolamine bipolar hippocampal LFP epochs (zenodo:23327706)",
+  "Name": "Scopolamine and human hippocampal LFP during memory encoding and retrieval (preprocessed epochs)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -52,5 +52,5 @@
     "epoched",
     "associative recognition memory"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }

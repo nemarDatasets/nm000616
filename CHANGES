@@ -1,3 +1,10 @@
+1.0.3 2026-12-04
+  - removed 1 auxiliary document/image/debris file(s).
+  - generated factual overview section from dataset metadata.
+  - generated factual conversion section from dataset metadata.
+  - repaired false no-licence boilerplate for open SPDX licence.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-02
   - Enrichment: Name 'Cholinergic blockade and human hippocampal theta bipolar LFP epochs' -> author title.
   - Enrichment: deprivate GeneratedBy.
