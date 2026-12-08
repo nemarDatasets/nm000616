@@ -6,6 +6,26 @@
   "methods_description": "Hippocampal depth-electrode LFP was bipolar-referenced and segmented by the original authors into 4.5-s epochs (4500 samples at 1000 Hz, in microvolts) for each drug condition (placebo, scopolamine) during an associative recognition memory task. Epochs were concatenated per subject and session into BIDS runs, with epoch_start events marking boundaries.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "2.0 GB (67 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".pkl",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "cb7b5c247a8155b36b76620e4ecc352cfbadd20008680cf8851dfbab09df63ad",
   "authors": {
     "Tamara Gedankien": {
       "orcid": "0000-0002-6007-3928",
@@ -98,25 +118,5 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "iEEG Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "sizes": [
-    "2.02 GB (67 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".pkl",
-    ".py",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "cb7b5c247a8155b36b76620e4ecc352cfbadd20008680cf8851dfbab09df63ad"
+  ]
 }
