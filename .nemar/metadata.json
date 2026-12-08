@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Scopolamine and human hippocampal LFP during memory encoding and retrieval (preprocessed epochs)",
-  "description": "Bipolar-referenced hippocampal local field potentials recorded with intracranial depth electrodes in 11 epilepsy patients performing an associative recognition memory task under placebo and scopolamine (cholinergic blockade) conditions. The data are author-preprocessed, discontinuous 4.5-s epochs sampled at 1000 Hz, concatenated per subject and session, comprising 22 runs and 5143 epochs. The dataset supports investigation of the role of hippocampal theta in memory encoding versus retrieval.",
-  "methods_description": "Hippocampal depth-electrode LFP was bipolar-referenced and pre-segmented by the original authors into 4.5-s epochs (4500 samples at 1000 Hz, microvolts) for placebo and scopolamine sessions. Epochs were concatenated per run with epoch_start events and BrainVision segment markers marking boundaries. Identical duplicate block files in the source were collapsed to one run per subject and session.",
+  "description": "Bipolar-referenced hippocampal local field potentials recorded with intracranial depth electrodes in 11 epilepsy patients performing an associative recognition memory task under placebo and scopolamine (cholinergic blockade) conditions. The data are author-preprocessed, discontinuous 4.5-s epochs sampled at 1000 Hz, totaling 5,143 epochs across 22 runs. The dataset supports investigation of the role of hippocampal theta oscillations in memory encoding versus retrieval.",
+  "methods_description": "Hippocampal depth-electrode LFP was bipolar-referenced and segmented by the original authors into 4.5-s epochs (4500 samples at 1000 Hz, in microvolts) for each drug condition (placebo, scopolamine) during an associative recognition memory task. Epochs were concatenated per subject and session into BIDS runs, with epoch_start events marking boundaries.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -71,6 +71,9 @@
       "term": "Theta Rhythm",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
+    },
+    {
+      "term": "memory encoding"
     },
     {
       "term": "associative recognition memory"
