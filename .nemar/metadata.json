@@ -2,30 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Scopolamine and human hippocampal LFP during memory encoding and retrieval (preprocessed epochs)",
-  "description": "Bipolar-referenced hippocampal local field potentials recorded with intracranial depth electrodes in 11 epilepsy patients performing an associative recognition memory task under placebo and scopolamine (cholinergic blockade) conditions. The data are author-preprocessed, discontinuous 4.5-s epochs sampled at 1000 Hz, totaling 5,143 epochs across 22 runs. The dataset supports investigation of the role of hippocampal theta oscillations in memory encoding versus retrieval.",
-  "methods_description": "Hippocampal depth-electrode LFP was bipolar-referenced and segmented by the original authors into 4.5-s epochs (4500 samples at 1000 Hz, in microvolts) for each drug condition (placebo, scopolamine) during an associative recognition memory task. Epochs were concatenated per subject and session into BIDS runs, with epoch_start events marking boundaries.",
+  "description": "Bipolar-referenced hippocampal local field potentials recorded with depth electrodes in 11 epilepsy patients performing an associative recognition memory task under placebo and scopolamine (cholinergic blockade) conditions. The data are author-preprocessed, discontinuous 4.5-s epochs sampled at 1000 Hz, totaling 5,143 epochs across 22 runs. The dataset supports investigation of the role of hippocampal theta oscillations in memory encoding versus retrieval.",
+  "methods_description": "Hippocampal depth-electrode LFP was bipolar-referenced and segmented by the original authors into 4.5-s epochs (4500 samples at 1000 Hz, in microvolts) for each drug condition (placebo, scopolamine), with up to 4 recording blocks per condition. Identical block files were collapsed into one run per subject and session, and epochs were concatenated with boundary markers during BIDS conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "iEEG Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "sizes": [
-    "2.0 GB (67 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".pkl",
-    ".py",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "cb7b5c247a8155b36b76620e4ecc352cfbadd20008680cf8851dfbab09df63ad",
   "authors": {
     "Tamara Gedankien": {
       "orcid": "0000-0002-6007-3928",
@@ -118,5 +98,23 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "2.02 GB (67 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "ce38b5e1c019c28dc9ecfef6ef57e772e78e75b14850b9b28baed81f1888e33b"
 }
