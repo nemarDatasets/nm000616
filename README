@@ -1,5 +1,7 @@
 # Scopolamine and human hippocampal LFP during memory encoding and retrieval (preprocessed epochs)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## What this dataset is
 
 BIDS (raw) iEEG dataset: Scopolamine and human hippocampal LFP during memory encoding and retrieval (preprocessed epochs). This deposit contains 11 participant(s); 2 session label(s); 22 iEEG recording(s); task(s): assocrecog. Source record: https://doi.org/10.5281/zenodo.23327706.

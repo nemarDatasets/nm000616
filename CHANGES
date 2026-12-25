@@ -1,4 +1,5 @@
 1.0.3 2026-12-04
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - removed 1 auxiliary document/image/debris file(s).
   - generated factual overview section from dataset metadata.
   - generated factual conversion section from dataset metadata.
