@@ -19,6 +19,14 @@ Epilepsy patients with implanted depth electrodes did an associative recognition
 
 According to the paper, the signal was sampled at 1 kHz on a Nihon Kohden 2100 clinical system under a bipolar montage with adjacent electrodes as reference.
 
+The paper also reports exclusions that matter for reuse:
+
+- a kurtosis threshold of 4 was applied to each trial to exclude abnormal events and interictal activity;
+- subject 3 was left out of the electrophysiological analyses because of a problem with the trigger pulses;
+- subjects 8, 10 and 11 were left out of the behavioral and electrophysiological analyses because of logfile errors.
+
+The paper numbers its subjects, while the Zenodo signal files use study codes. The signal files do not say which code belongs to which number, or whether the kurtosis threshold was already applied to the deposited epochs. All 11 participants with signal files are included here.
+
 | label | meaning |
 |---|---|
 | `ses-placebo` | session with placebo (saline) |

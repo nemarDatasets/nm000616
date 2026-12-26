@@ -1,3 +1,6 @@
+1.0.5	2026-12-26
+	- README.md: added the trial and subject exclusions that the paper reports, and what the signal files leave open about them.
+
 1.0.4	2026-12-26
 	- README.md rewritten: describes only files in this version; removed internal notes and the file-by-file source table.
 	- Name set to the title of the source Zenodo record.
