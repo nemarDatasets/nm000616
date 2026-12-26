@@ -156,7 +156,7 @@ def main():
                     "iEEGPlacementScheme": "stereo-EEG hippocampal depth electrodes, bipolar-referenced contact pairs",
                     "ElectricalStimulation": False, "SoftwareFilters": "n/a",
                     "SubjectArtefactDescription": f"{n_ep} discontinuous preprocessed epochs of {EPLEN} samples concatenated in source order; NOT a continuous recording. Units are µV (as provided by the authors' release)."})
-                eb = f"sub-UT{sub}_ses-{cond}_space-Other"
+                eb = f"sub-UT{sub}_ses-{cond}"
                 wtsv(os.path.join(d, eb + "_electrodes.tsv"), ["name", "x", "y", "z", "size", "group"],
                      [[n, "n/a", "n/a", "n/a", "n/a", "hippocampus"] for n in ch_names])
                 wjson(os.path.join(d, eb + "_coordsystem.json"),

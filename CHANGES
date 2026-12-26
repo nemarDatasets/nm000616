@@ -6,6 +6,7 @@
 	- SourceDatasets pinned to Zenodo record 23327706.
 	- Recording sidecars: added manufacturer, model, institution and 60 Hz power line frequency.
 	- code/: removed local paths and per-run source file lists.
+	- Electrode and coordinate system files: removed the space-Other label from the file names, because no coordinates are available. Contents unchanged.
 	- Added LICENSE and a quality report in derivatives/neuralreport.
 
 1.0.3	2026-12-04
