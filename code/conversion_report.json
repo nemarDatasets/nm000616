@@ -204,12 +204,6 @@
       "cond": "placebo",
       "block": 1,
       "source_md5": "be7a3c6191e7747172951cc2b8a4a6a5",
-      "source_files": [
-        "placebo_block_1_UT316.pkl",
-        "placebo_block_2_UT316.pkl",
-        "placebo_block_3_UT316.pkl",
-        "placebo_block_4_UT316.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 5,
       "n_samples": 1080000,
@@ -248,12 +242,6 @@
       "cond": "scopolamine",
       "block": 1,
       "source_md5": "3a495c094950af5bf94f6d6d00dd706a",
-      "source_files": [
-        "scopolamine_block_1_UT316.pkl",
-        "scopolamine_block_2_UT316.pkl",
-        "scopolamine_block_3_UT316.pkl",
-        "scopolamine_block_4_UT316.pkl"
-      ],
       "n_epochs": 239,
       "n_channels": 5,
       "n_samples": 1075500,
@@ -292,12 +280,6 @@
       "cond": "placebo",
       "block": 1,
       "source_md5": "78a348ca4f046c3783b048dc9e2f8997",
-      "source_files": [
-        "placebo_block_1_UT325.pkl",
-        "placebo_block_2_UT325.pkl",
-        "placebo_block_3_UT325.pkl",
-        "placebo_block_4_UT325.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 8,
       "n_samples": 1080000,
@@ -336,12 +318,6 @@
       "cond": "scopolamine",
       "block": 1,
       "source_md5": "8ca6ea314f3bd52c9a185f42bd85a8aa",
-      "source_files": [
-        "scopolamine_block_1_UT325.pkl",
-        "scopolamine_block_2_UT325.pkl",
-        "scopolamine_block_3_UT325.pkl",
-        "scopolamine_block_4_UT325.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 8,
       "n_samples": 1080000,
@@ -380,12 +356,6 @@
       "cond": "placebo",
       "block": 1,
       "source_md5": "b19f89030cb38dc84885b79853a47b23",
-      "source_files": [
-        "placebo_block_1_UT350.pkl",
-        "placebo_block_2_UT350.pkl",
-        "placebo_block_3_UT350.pkl",
-        "placebo_block_4_UT350.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 10,
       "n_samples": 1080000,
@@ -424,12 +394,6 @@
       "cond": "scopolamine",
       "block": 1,
       "source_md5": "e335ef032ec6100d97fa6c4ebc799f3e",
-      "source_files": [
-        "scopolamine_block_1_UT350.pkl",
-        "scopolamine_block_2_UT350.pkl",
-        "scopolamine_block_3_UT350.pkl",
-        "scopolamine_block_4_UT350.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 10,
       "n_samples": 1080000,
@@ -468,12 +432,6 @@
       "cond": "placebo",
       "block": 1,
       "source_md5": "7c4098990c70d4125081625a4b1cd732",
-      "source_files": [
-        "placebo_block_1_UT357.pkl",
-        "placebo_block_2_UT357.pkl",
-        "placebo_block_3_UT357.pkl",
-        "placebo_block_4_UT357.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 9,
       "n_samples": 1080000,
@@ -512,12 +470,6 @@
       "cond": "scopolamine",
       "block": 1,
       "source_md5": "d4b51bef454e869fb207d90f36928821",
-      "source_files": [
-        "scopolamine_block_1_UT357.pkl",
-        "scopolamine_block_2_UT357.pkl",
-        "scopolamine_block_3_UT357.pkl",
-        "scopolamine_block_4_UT357.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 9,
       "n_samples": 1080000,
@@ -556,12 +508,6 @@
       "cond": "placebo",
       "block": 1,
       "source_md5": "1d8f82361fe9dcaeaf4d905340840334",
-      "source_files": [
-        "placebo_block_1_UT360.pkl",
-        "placebo_block_2_UT360.pkl",
-        "placebo_block_3_UT360.pkl",
-        "placebo_block_4_UT360.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 10,
       "n_samples": 1080000,
@@ -600,12 +546,6 @@
       "cond": "scopolamine",
       "block": 1,
       "source_md5": "4934261d8184ca1359fc213e4990c773",
-      "source_files": [
-        "scopolamine_block_1_UT360.pkl",
-        "scopolamine_block_2_UT360.pkl",
-        "scopolamine_block_3_UT360.pkl",
-        "scopolamine_block_4_UT360.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 10,
       "n_samples": 1080000,
@@ -644,12 +584,6 @@
       "cond": "placebo",
       "block": 1,
       "source_md5": "7567aea3a8b0fcb385034f269559a1c4",
-      "source_files": [
-        "placebo_block_1_UT367.pkl",
-        "placebo_block_2_UT367.pkl",
-        "placebo_block_3_UT367.pkl",
-        "placebo_block_4_UT367.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 10,
       "n_samples": 1080000,
@@ -688,12 +622,6 @@
       "cond": "scopolamine",
       "block": 1,
       "source_md5": "fc5df6671adcd3fe3e4f79ce6071dac2",
-      "source_files": [
-        "scopolamine_block_1_UT367.pkl",
-        "scopolamine_block_2_UT367.pkl",
-        "scopolamine_block_3_UT367.pkl",
-        "scopolamine_block_4_UT367.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 10,
       "n_samples": 1080000,
@@ -732,12 +660,6 @@
       "cond": "placebo",
       "block": 1,
       "source_md5": "70954fe69f0a83fd607dc94cffefccf7",
-      "source_files": [
-        "placebo_block_1_UT372.pkl",
-        "placebo_block_2_UT372.pkl",
-        "placebo_block_3_UT372.pkl",
-        "placebo_block_4_UT372.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 4,
       "n_samples": 1080000,
@@ -776,12 +698,6 @@
       "cond": "scopolamine",
       "block": 1,
       "source_md5": "48555349d11127a80126ea6a9c06a679",
-      "source_files": [
-        "scopolamine_block_1_UT372.pkl",
-        "scopolamine_block_2_UT372.pkl",
-        "scopolamine_block_3_UT372.pkl",
-        "scopolamine_block_4_UT372.pkl"
-      ],
       "n_epochs": 209,
       "n_channels": 4,
       "n_samples": 940500,
@@ -820,12 +736,6 @@
       "cond": "placebo",
       "block": 1,
       "source_md5": "c4474b085d9ceff10e24b5f6fc552189",
-      "source_files": [
-        "placebo_block_1_UT377.pkl",
-        "placebo_block_2_UT377.pkl",
-        "placebo_block_3_UT377.pkl",
-        "placebo_block_4_UT377.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 6,
       "n_samples": 1080000,
@@ -864,12 +774,6 @@
       "cond": "scopolamine",
       "block": 1,
       "source_md5": "b288cfc5e89d117a38f48240ae62ab04",
-      "source_files": [
-        "scopolamine_block_1_UT377.pkl",
-        "scopolamine_block_2_UT377.pkl",
-        "scopolamine_block_3_UT377.pkl",
-        "scopolamine_block_4_UT377.pkl"
-      ],
       "n_epochs": 239,
       "n_channels": 6,
       "n_samples": 1075500,
@@ -908,11 +812,6 @@
       "cond": "placebo",
       "block": 1,
       "source_md5": "e39042ed93f7efbb81a4dd09af54b6f3",
-      "source_files": [
-        "placebo_block_1_UT381.pkl",
-        "placebo_block_3_UT381.pkl",
-        "placebo_block_4_UT381.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 6,
       "n_samples": 1080000,
@@ -951,12 +850,6 @@
       "cond": "scopolamine",
       "block": 1,
       "source_md5": "ee8191212d2455dc371ac7d8b40d5153",
-      "source_files": [
-        "scopolamine_block_1_UT381.pkl",
-        "scopolamine_block_2_UT381.pkl",
-        "scopolamine_block_3_UT381.pkl",
-        "scopolamine_block_4_UT381.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 6,
       "n_samples": 1080000,
@@ -995,12 +888,6 @@
       "cond": "placebo",
       "block": 1,
       "source_md5": "2c047c4337a355bfe1c60db08b366fa2",
-      "source_files": [
-        "placebo_block_1_UT385.pkl",
-        "placebo_block_2_UT385.pkl",
-        "placebo_block_3_UT385.pkl",
-        "placebo_block_4_UT385.pkl"
-      ],
       "n_epochs": 176,
       "n_channels": 11,
       "n_samples": 792000,
@@ -1039,12 +926,6 @@
       "cond": "scopolamine",
       "block": 1,
       "source_md5": "8b3c4ed2967e825c118267193d5b9f98",
-      "source_files": [
-        "scopolamine_block_1_UT385.pkl",
-        "scopolamine_block_2_UT385.pkl",
-        "scopolamine_block_3_UT385.pkl",
-        "scopolamine_block_4_UT385.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 11,
       "n_samples": 1080000,
@@ -1083,12 +964,6 @@
       "cond": "placebo",
       "block": 1,
       "source_md5": "4d9656e0931f59a74270524e4c4ffe8e",
-      "source_files": [
-        "placebo_block_1_UT389.pkl",
-        "placebo_block_2_UT389.pkl",
-        "placebo_block_3_UT389.pkl",
-        "placebo_block_4_UT389.pkl"
-      ],
       "n_epochs": 200,
       "n_channels": 7,
       "n_samples": 900000,
@@ -1127,12 +1002,6 @@
       "cond": "scopolamine",
       "block": 1,
       "source_md5": "550ca7ed6794e8707d19d36a7fec17ad",
-      "source_files": [
-        "scopolamine_block_1_UT389.pkl",
-        "scopolamine_block_2_UT389.pkl",
-        "scopolamine_block_3_UT389.pkl",
-        "scopolamine_block_4_UT389.pkl"
-      ],
       "n_epochs": 240,
       "n_channels": 7,
       "n_samples": 1080000,

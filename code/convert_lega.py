@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""zenodo:23327706 Gedankien...Lega 2026 scopolamine: bipolar hippocampal LFP epochs -> private BIDS-iEEG draft.
-Run INSIDE a Voyager Job (NO upload, NO NEMAR). Restricted numpy-only unpickler (never plain pickle.load).
-Source files: work/unlock400/lega/files/{placebo,scopolamine}_block_{1..4}_UT<code>.pkl, each a numpy ndarray
+"""zenodo:23327706 Gedankien...Lega 2026 scopolamine: bipolar hippocampal LFP epochs -> BIDS iEEG.
+Set SRC_DIR (folder with the Zenodo .pkl files) and RUN (output folder). Restricted numpy-only unpickler (never plain pickle.load).
+Source files: $SRC_DIR/{placebo,scopolamine}_block_{1..4}_UT<code>.pkl, each a numpy ndarray
 (n_epochs, n_channels, n_samples=4500) float64, 1 kHz, bipolar hippocampal contacts; one file missing
 (placebo_block_2_UT381) per the publisher's own file list (checked: 87 of 88 combinations present).
 Writes $RUN/lega_23327706/bids_draft/ (rebuilt each run).
@@ -10,9 +10,8 @@ import collections, csv, glob, hashlib, json, os, re, shutil, sys
 import numpy as np
 import pickle
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261001"
 RUN = os.environ["RUN"]
-SRC = os.path.join(R, "work/unlock400/lega/files")
+SRC = os.environ["SRC_DIR"]
 D = os.path.join(RUN, "lega_23327706")
 OUT = os.path.join(D, "bids_draft")
 SFREQ = 1000.0
@@ -164,7 +163,7 @@ def main():
                       {"iEEGCoordinateSystem": "Other", "iEEGCoordinateUnits": "n/a",
                        "iEEGCoordinateSystemDescription": "No contact coordinates are part of the source release; bipolar hippocampal channel labels hipNN are assigned by this conversion."})
                 rec = dict(sub=f"UT{sub}", cond=cond, block=block, source_md5=md5,
-                           source_files=[f"{cond}_block_{b}_UT{sub}.pkl" for b in src_blocks], n_epochs=n_ep, n_channels=n_ch, n_samples=x.shape[1],
+                           n_epochs=n_ep, n_channels=n_ch, n_samples=x.shape[1],
                            duration_s=dur, roundtrip_max_rel_err=err, roundtrip_ok=err < 1e-6,
                            spot_check=[{"epoch_index": i + 1, "first3_source": arr[i, 0, :3].tolist()} for i in (0, n_ep // 2, n_ep - 1)])
                 REC.append(rec)
@@ -187,12 +186,12 @@ def main():
 
     refs = ["Gedankien T, Kriegel J, Zabeh E, McDonagh D, Lega B, Jacobs J. Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval. eLife 14 (2026). Data: https://doi.org/10.5281/zenodo.23327706",
             "Data licence: CC BY 4.0."]
-    dsd = {"Name": "Cholinergic blockade and human hippocampal theta: scopolamine/placebo bipolar hippocampal LFP epochs (Gedankien et al., zenodo:23327706)",
-           "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": "CC-BY-4.0",
+    dsd = {"Name": "Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval",
+           "BIDSVersion": "1.10.0", "DatasetType": "derivative", "License": "CC-BY-4.0",
            "Authors": ["Tamara Gedankien", "Jennifer Kriegel", "Erfan Zabeh", "David McDonagh", "Bradley Lega", "Joshua Jacobs"],
-           "Acknowledgements": "Data released by the authors on Zenodo under CC BY 4.0; converted to private BIDS-iEEG draft (not uploaded/published).",
+           "Acknowledgements": "Data released by the authors on Zenodo under CC BY 4.0; converted to BIDS iEEG.",
            "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.23327706.",
-           "EthicsApprovals": ["Human intracranial recordings; IRB approval per the source study (not detailed in the Zenodo record metadata)."],
+           "EthicsApprovals": ["All participants provided written informed consent to participate in the study and for the publication of the results. The study protocol was approved by the IRB of Human Subjects Research of the UTSW prior to data collection."],
            "ReferencesAndLinks": refs, "DatasetDOI": "n/a",
            "GeneratedBy": [{"Name": "Gedankien/Lega preprocessing", "Description": "Bipolar-referenced hippocampal LFP, pre-segmented by the authors into 4.5-s epochs per condition, stored as numpy pickles.", "CodeURL": "n/a"},
                            {"Name": "convert_lega.py", "Description": "BIDS conversion: epochs concatenated per run with boundary events; restricted numpy-only unpickler used to load source pickles.", "CodeURL": "n/a"}],
@@ -201,8 +200,8 @@ def main():
     dsd.pop("DatasetDOI")
     wjson(os.path.join(OUT, "dataset_description.json"), dsd)
 
-    per = "\n".join(f"| sub-{r['sub']} | ses-{r['cond']} | {', '.join(r['source_files'])} | {r['n_channels']} | {r['n_epochs']} |" for r in REC)
-    readme = f"""# Gedankien/Lega scopolamine bipolar hippocampal LFP epochs (zenodo:23327706)
+    per = "\n".join(f"| sub-{r['sub']} | ses-{r['cond']} | {r['n_channels']} | {r['n_epochs']} |" for r in REC)
+    readme = f"""# Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval
 
 IMPORTANT: PREPROCESSED, DISCONTINUOUS 4.5-s EPOCHS, not continuous recordings. Each run concatenates all epochs of
 one subject/session in source array order; `epoch_start` events in `*_events.tsv` and BrainVision `New Segment`
@@ -217,8 +216,8 @@ restricted numpy-only unpickler (no arbitrary code execution).
 ## Duplicate block files in the source (important)
 The Zenodo record names 87 files `<condition>_block_<1-4>_UT<code>.pkl`, but within each subject and condition every
 block file is byte-identical (same MD5, also listed by Zenodo itself): the record holds only {len(REC)} distinct arrays.
-This draft therefore writes ONE run per subject and session (placebo / scopolamine) and lists the identical source
-files per run below; {n_dup_files} duplicate files were not converted again. Each person and each array appears once.
+This conversion therefore writes ONE run per subject and session (placebo / scopolamine).
+ {n_dup_files} duplicate files were not converted again. Each person and each array appears once.
 
 ## Content
 - {len(subs)} subjects, 2 sessions each (placebo, scopolamine), {len(REC)} runs, {total_epochs} epochs total
@@ -226,16 +225,16 @@ files per run below; {n_dup_files} duplicate files were not converted again. Eac
 - Each epoch is 4500 samples (4.5 s) at 1000 Hz. Units are microvolts (as provided in the release).
 - Channel count (bipolar hippocampal pairs) varies by subject ({min(chan_count.values())}-{max(chan_count.values())}
   channels); channel names `hipNN` are assigned by this conversion (the release carries no contact labels).
-- `behavioral.xlsx` (also in the Zenodo record) was fetched but not cross-referenced into events.tsv for this draft;
+- `behavioral.xlsx` (also in the Zenodo record) was fetched but not cross-referenced into events.tsv;
   events carry only `epoch_start` markers from the array structure.
 - Missing combination: {', '.join(missing_expected) if missing_expected else 'none'}.
 
-| subject | session | identical source files | channels | epochs |
-|---|---|---|---|---|
+| subject | session | channels | epochs |
+|---|---|---|---|
 {per}
 
-## Overlap check with nm000598 (Seger/Lega/Ekstrom 2023, private NEMAR)
-nm000598 (Zenodo 8058006, Seger/Lega/Ekstrom 2023, UT Southwestern) also has 11 patients from the Lega lab. Its
+## Possible participant overlap
+Zenodo record 8058006 (Seger/Lega/Ekstrom 2023, UT Southwestern) also has 11 patients from the Lega lab. Its
 release labels patients 1-11 with monopolar hippocampal contacts; this record labels them UT316-UT389 with bipolar
 pairs. Neither release carries a shared identifier, age, sex or date, so person overlap cannot be decided from the
 files: treat it as POSSIBLE (same lab and site) until the authors confirm.

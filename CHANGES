@@ -1,18 +1,28 @@
-1.0.3 2026-12-04
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - removed 1 auxiliary document/image/debris file(s).
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - repaired false no-licence boilerplate for open SPDX licence.
-  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+1.0.4	2026-12-26
+	- README.md rewritten: describes only files in this version; removed internal notes and the file-by-file source table.
+	- Name set to the title of the source Zenodo record.
+	- DatasetType set to derivative, because the authors epoched the signal.
+	- EthicsApprovals now quotes the ethics statement of the paper.
+	- SourceDatasets pinned to Zenodo record 23327706.
+	- Recording sidecars: added manufacturer, model, institution and 60 Hz power line frequency.
+	- code/: removed local paths and per-run source file lists.
+	- Added LICENSE and a quality report in derivatives/neuralreport.
 
-1.0.2 2026-12-02
-  - Enrichment: Name 'Cholinergic blockade and human hippocampal theta bipolar LFP epochs' -> author title.
-  - Enrichment: deprivate GeneratedBy.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+1.0.3	2026-12-04
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- removed 1 auxiliary document/image/debris file(s).
+	- generated factual overview section from dataset metadata.
+	- generated factual conversion section from dataset metadata.
+	- repaired false no-licence boilerplate for open SPDX licence.
+	- Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.1 2026-11-25
-  - Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.
+1.0.2	2026-12-02
+	- Enrichment: Name 'Cholinergic blockade and human hippocampal theta bipolar LFP epochs' -> author title.
+	- Enrichment: deprivate GeneratedBy.
+	- Enrichment: README citation section.
+	- Enrichment: README licence/ethics status.
+	- Enrichment: README at-a-glance.
+	- Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
+1.0.1	2026-11-25
+	- Prepare for NEMAR publication: add verified EthicsApprovals, clean dataset Name, and add standard NEMAR BIDS validation workflows.

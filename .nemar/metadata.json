@@ -1,11 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Scopolamine and human hippocampal LFP during memory encoding and retrieval (preprocessed epochs)",
+  "title": "Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval",
   "description": "Bipolar-referenced hippocampal local field potentials recorded with depth electrodes in 11 epilepsy patients performing an associative recognition memory task under placebo and scopolamine (cholinergic blockade) conditions. The data are author-preprocessed, discontinuous 4.5-s epochs sampled at 1000 Hz, totaling 5,143 epochs across 22 runs. The dataset supports investigation of the role of hippocampal theta oscillations in memory encoding versus retrieval.",
   "methods_description": "Hippocampal depth-electrode LFP was bipolar-referenced and segmented by the original authors into 4.5-s epochs (4500 samples at 1000 Hz, in microvolts) for each drug condition (placebo, scopolamine), with up to 4 recording blocks per condition. Identical block files were collapsed into one run per subject and session, and epochs were concatenated with boundary markers during BIDS conversion.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Tamara Gedankien": {
       "orcid": "0000-0002-6007-3928",

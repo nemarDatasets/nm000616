@@ -2,7 +2,7 @@
   "TaskName": "assocrecog",
   "TaskDescription": "Associative recognition memory task, scopolamine session: bipolar hippocampal LFP, 209 discontinuous 4.5-s epochs concatenated in source order (each epoch_start event marks a boundary).",
   "SamplingFrequency": 1000.0,
-  "PowerLineFrequency": "n/a",
+  "PowerLineFrequency": 60,
   "RecordingType": "epoched",
   "EpochLength": 4.5,
   "RecordingDuration": 940.5,
@@ -19,5 +19,8 @@
   "iEEGPlacementScheme": "stereo-EEG hippocampal depth electrodes, bipolar-referenced contact pairs",
   "ElectricalStimulation": false,
   "SoftwareFilters": "n/a",
-  "SubjectArtefactDescription": "209 discontinuous preprocessed epochs of 4500 samples concatenated in source order; NOT a continuous recording. Units are µV (as provided by the authors' release)."
+  "SubjectArtefactDescription": "209 discontinuous preprocessed epochs of 4500 samples concatenated in source order; NOT a continuous recording. Units are µV (as provided by the authors' release).",
+  "Manufacturer": "Nihon Kohden",
+  "ManufacturersModelName": "2100 clinical system",
+  "InstitutionName": "University of Texas Southwestern Medical Center"
 }

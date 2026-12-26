@@ -6,7 +6,5 @@
   "recording_types": [
     "epoched"
   ],
-  "dropped_work_files": [],
-  "source_draft": "work/unlock400/lega_23327706/bids_draft",
-  "staged_by": "harness/dep1025a_stage.py"
+  "dropped_work_files": []
 }

@@ -1,11 +1,11 @@
 {
   "participant_id": {
-    "Description": "de-identified patient study code used by the authors (UT### Zenodo file naming)"
+    "Description": "Participant label: sub- plus the de-identified study code that the authors use in their public Zenodo release."
   },
   "species": {
-    "Description": "species"
+    "Description": "Species of the participant."
   },
   "sex": {
-    "Description": "not released in these files"
+    "Description": "Sex; n/a because it was not taken from the source release."
   }
 }

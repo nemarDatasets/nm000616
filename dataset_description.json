@@ -1,7 +1,7 @@
 {
-  "Name": "Scopolamine and human hippocampal LFP during memory encoding and retrieval (preprocessed epochs)",
+  "Name": "Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Tamara Gedankien",
@@ -11,36 +11,30 @@
     "Bradley Lega",
     "Joshua Jacobs"
   ],
-  "Acknowledgements": "Private NEMAR copy of Zenodo record 23327706 (Gedankien, Kriegel, Zabeh, McDonagh, Lega, Jacobs; 'Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval'; doi:10.5281/zenodo.23327706). Not to be published. Licence: CC BY 4.0 (Zenodo record 23327706 licence field: 'cc-by-4.0', Creative Commons Attribution 4.0 International).",
-  "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.23327706.",
+  "Acknowledgements": "Data released by the authors on Zenodo (record 23327706) under CC BY 4.0.",
+  "HowToAcknowledge": "Cite the Zenodo record https://doi.org/10.5281/zenodo.23327706 and the paper https://doi.org/10.7554/eLife.108972.",
   "EthicsApprovals": [
-    "Institutional Review Board of Human Subjects Research, University of Texas Southwestern Medical Center; written informed consent (Gedankien et al. 2026, eLife, PMC13754277)."
+    "All participants provided written informed consent to participate in the study and for the publication of the results. The study protocol was approved by the IRB of Human Subjects Research of the UTSW prior to data collection."
   ],
   "ReferencesAndLinks": [
-    "Gedankien T, Kriegel J, Zabeh E, McDonagh D, Lega B, Jacobs J. Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval. eLife 14 (2026). Data: https://doi.org/10.5281/zenodo.23327706",
-    "Data licence: CC BY 4.0.",
+    "Gedankien T, Kriegel J, Zabeh E, McDonagh D, Lega BC, Jacobs J (2026). Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval. eLife 14. https://doi.org/10.7554/eLife.108972",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754277/"
   ],
   "GeneratedBy": [
     {
-      "Name": "Gedankien/Lega preprocessing",
-      "Description": "Bipolar-referenced hippocampal LFP, pre-segmented by the authors into 4.5-s epochs per condition, stored as numpy pickles.",
-      "CodeURL": "n/a"
+      "Name": "Author preprocessing",
+      "Description": "Bipolar-referenced hippocampal LFP segmented by the original authors into 4.5-s epochs per drug condition."
     },
     {
       "Name": "convert_lega.py",
-      "Description": "BIDS conversion: epochs concatenated per run with boundary events; restricted numpy-only unpickler used to load source pickles.",
-      "CodeURL": "n/a"
-    },
-    {
-      "Name": "dep1025a_stage.py",
-      "Description": "Packaging of the unlock400 BIDS draft as a NEMAR deposit (README/licence text only; data files unchanged)."
+      "Description": "BIDS conversion: the epochs of each subject and session are concatenated into one BrainVision file with a boundary event at every epoch start."
     }
   ],
   "SourceDatasets": [
     {
+      "URL": "https://doi.org/10.5281/zenodo.23327706",
       "DOI": "10.5281/zenodo.23327706",
-      "URL": "https://doi.org/10.5281/zenodo.23327706"
+      "Version": "Zenodo record 23327706 (2026-10-13)"
     }
   ],
   "Keywords": [
@@ -52,5 +46,5 @@
     "epoched",
     "associative recognition memory"
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }
