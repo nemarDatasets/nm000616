@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval",
-  "description": "Intracranial hippocampal local field potentials from 11 epilepsy patients with implanted depth electrodes performing an associative recognition memory task under scopolamine (cholinergic blockade) and placebo in randomized, double-blind sessions. The data are bipolar-referenced and pre-segmented into 4.5-s epochs by the original authors, then converted to BIDS iEEG. The dataset supports investigation of the role of hippocampal theta oscillations in memory encoding versus retrieval.",
-  "methods_description": "Signals were recorded at 1 kHz on a Nihon Kohden 2100 clinical system using a bipolar montage with adjacent electrodes as reference. Participants studied word pairs, completed a math distractor, then judged test pairs as intact, rearranged or new, in two sessions (scopolamine and saline placebo). The conversion to BIDS did not filter, resample or re-reference the signal; epochs of each participant and session were concatenated with boundary events at each epoch start.",
+  "description": "Hippocampal local field potentials recorded with depth electrodes in 11 epilepsy patients performing an associative recognition memory task under scopolamine (cholinergic blockade) and placebo in two randomized, double-blind sessions. The derivative dataset contains bipolar-referenced signals already segmented into 4.5-s epochs by the original authors and converted to BIDS iEEG. It supports investigation of the role of hippocampal theta oscillations in memory encoding versus retrieval.",
+  "methods_description": "Signals were sampled at 1 kHz on a Nihon Kohden 2100 clinical system using a bipolar montage with adjacent electrodes as reference. Participants studied word pairs, completed a math distractor, then judged test pairs as intact, rearranged or new. Epochs from each participant and session were concatenated into a single BrainVision file with boundary events marking each epoch start.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -77,6 +77,11 @@
     },
     {
       "term": "cholinergic blockade"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -125,5 +130,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c621e8776b2926997ecb96d6889cf76b840a44ce24027c1ab8d890794b1e4c1c"
+  "source_hash": "bd3eb88a77bfdfb2bb6246137ce7d6719fcfb1cbe12b4978040b221998b1ed00"
 }
