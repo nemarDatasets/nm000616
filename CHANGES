@@ -1,3 +1,6 @@
+1.0.6	2026-12-26
+	- README.md: corrected the note on subject numbers; behavioral.xlsx in the Zenodo record lists them for nine participants.
+
 1.0.5	2026-12-26
 	- README.md: added the trial and subject exclusions that the paper reports, and what the signal files leave open about them.
 

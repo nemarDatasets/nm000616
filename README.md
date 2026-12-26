@@ -25,7 +25,7 @@ The paper also reports exclusions that matter for reuse:
 - subject 3 was left out of the electrophysiological analyses because of a problem with the trigger pulses;
 - subjects 8, 10 and 11 were left out of the behavioral and electrophysiological analyses because of logfile errors.
 
-The paper numbers its subjects, while the Zenodo signal files use study codes. The signal files do not say which code belongs to which number, or whether the kurtosis threshold was already applied to the deposited epochs. All 11 participants with signal files are included here.
+The paper numbers its subjects, while the Zenodo signal files use study codes. The signal files do not link the two, but `behavioral.xlsx` in the same Zenodo record lists a subject number beside the study code for nine participants: eight of the 11 with signal files, and one without. Three participants with signal files have no rows in it. Check that workbook on Zenodo before you apply the exclusions above. The signal files also do not say whether the kurtosis threshold was already applied to the deposited epochs. All 11 participants with signal files are included here.
 
 | label | meaning |
 |---|---|
