@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000616-blue)](https://doi.org/10.82901/nemar.nm000616)
+
 # Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval
 
 This dataset is a derivative: hippocampal local field potentials (LFP) from depth electrodes, bipolar-referenced and already cut into 4.5-s epochs by the original authors, converted to BIDS iEEG. It is not continuous raw data.
