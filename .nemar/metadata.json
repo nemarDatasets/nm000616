@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval",
-  "description": "This derivative BIDS iEEG dataset contains bipolar-referenced hippocampal local field potentials from 11 epilepsy patients with implanted depth electrodes. Each patient performed an associative recognition memory task in two randomized, double-blind sessions, one with scopolamine (cholinergic blockade) and one with placebo. The signals are stored as 4.5-s epochs concatenated per session (22 recordings, 5,143 epochs, sampled at 1000 Hz), with epoch boundaries marked as events.",
-  "methods_description": "Signals were recorded at 1 kHz on a Nihon Kohden 2100 clinical system using a bipolar montage with adjacent electrodes as reference. Participants studied word pairs, completed a math distractor, then judged test pairs as intact, rearranged or new. The original authors segmented the data into 4.5-s epochs, and these were converted to BrainVision format in BIDS without filtering, resampling or re-referencing.",
+  "description": "Hippocampal local field potentials recorded from depth electrodes in 11 epilepsy patients performing an associative recognition memory task under randomized, double-blind scopolamine and placebo sessions. The data are a BIDS iEEG derivative of bipolar-referenced signals already segmented into 4.5-s epochs by the original authors. The dataset supports investigation of the role of cholinergic signaling and hippocampal theta oscillations in memory encoding versus retrieval.",
+  "methods_description": "Intracranial hippocampal LFP was sampled at 1 kHz on a Nihon Kohden 2100 clinical system with a bipolar montage using adjacent electrodes as reference. Participants studied word pairs, completed a math distractor, then judged test pairs as intact, rearranged or new, in two sessions (scopolamine and saline placebo). Epochs of each participant and session were concatenated into one BrainVision file with boundary events marking epoch starts.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -63,20 +63,25 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     },
     {
-      "term": "Theta Rhythm",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
-    },
-    {
       "term": "Scopolamine",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012601"
+    },
+    {
+      "term": "Theta Rhythm",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
     },
     {
       "term": "associative recognition memory"
     },
     {
       "term": "cholinergic blockade"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -125,5 +130,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a167dbb7aa01fee9db77a0d9eb125f8d7e55b74bb289befa0bd455cb1f2d57ab"
+  "source_hash": "f234cc4e2288112e03d1af43f6360e8e9dfe56938f0c71d6c378716fe24f0f09"
 }
